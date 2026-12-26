@@ -1,6 +1,7 @@
 # Calbank Volatility Dashboard
 
 This project presents a **Streamlit-based dashboard** that models and forecasts stock price volatility for **Calbank PLC** using time series models such as **GARCH**. It visualizes trends, model diagnostics, and forecast results to provide financial insights.
+[View My Power BI Dashboard]([https://app.powerbi.com/view?r=YOUR-LINK](http://calbank-volatility-dashboard-yno28434thf8nyacus9yqd.streamlit.app/))
 
 ## 🔍 Features
 
