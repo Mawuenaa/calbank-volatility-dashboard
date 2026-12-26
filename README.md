@@ -53,7 +53,7 @@ calbank-volatility-dashboard/
 
 Below is a preview of the CalBank Volatility Forecast Dashboard created using Streamlit and GARCH modeling:
 
-![Dashboard Screenshot](images/dashboard.png)
+![Dashboard Screenshot]\(images/dashboard.png)
 
 ## 💡 Motivation
 
