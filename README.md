@@ -1,6 +1,8 @@
 # Calbank Volatility Dashboard
 
 This project presents a **Streamlit-based dashboard** that models and forecasts stock price volatility for **Calbank PLC** using time series models such as **GARCH**. It visualizes trends, model diagnostics, and forecast results to provide financial insights.
+
+![Dashboard Screenshot](images/dashboard.png)
 #### [Click to view Dashboard](http://calbank-volatility-dashboard-yno28434thf8nyacus9yqd.streamlit.app/)
 
 ## 🔍 Features
@@ -48,12 +50,6 @@ calbank-volatility-dashboard/
    ```bash
    streamlit run calbank_garch_app.py
    ```
-
-## 📈 Example Forecast Plot
-
-Below is a preview of the CalBank Volatility Forecast Dashboard created using Streamlit and GARCH modeling:
-
-![Dashboard Screenshot](images/dashboard.png)
 
 ## 💡 Motivation
 
